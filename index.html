@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>LASER ADVENTURE | Impresora Láser</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- =================================
+         NAVEGACIÓN
+    ================================== -->
+
+    <header>
+
+        <nav class="navbar">
+
+            <div class="logo">
+                LASER<span>ADVENTURE</span>
+            </div>
+
+            <div class="nav-links">
+
+                <button data-section="inicio">
+                    INICIO
+                </button>
+
+                <button data-section="proceso">
+                    PROCESO
+                </button>
+
+                <button data-section="historia">
+                    HISTORIA
+                </button>
+
+                <button data-section="componentes">
+                    COMPONENTES
+                </button>
+
+                <button data-section="quiz">
+                    QUIZ
+                </button>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <!-- =================================
+         CONTENEDOR PRINCIPAL
+    ================================== -->
+
+    <main>
+
+
+        <!-- =================================
+             SECCIÓN INICIO
+        ================================== -->
+
+        <section id="inicio" class="page-section active-section">
+
+            <div class="hero">
+
+                <div class="hero-content">
+
+                    <p class="subtitle">
+                        TECNOLOGÍA DE IMPRESIÓN
+                    </p>
+
+                    <h1>
+                        El viaje de una
+                        <span>hoja</span>
+                    </h1>
+
+                    <p>
+                        Descubre cómo funciona una
+                        impresora láser desde el momento
+                        en que recibe la información
+                        hasta que entrega el documento.
+                    </p>
+
+                    <button
+                        class="main-button"
+                        data-section="proceso">
+
+                        Comenzar experiencia →
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================
+             PROCESO
+        ================================== -->
+
+        <section id="proceso" class="page-section">
+
+            <div class="section-content">
+
+                <div class="section-title">
+
+                    <p>01 — FUNCIONAMIENTO</p>
+
+                    <h2>
+                        El proceso de
+                        <span>impresión</span>
+                    </h2>
+
+                    <p>
+                        Presiona el botón y observa
+                        cómo la hoja recorre las
+                        diferentes etapas.
+                    </p>
+
+                </div>
+
+
+                <!-- IMPRESORA -->
+
+                <div class="printer-animation">
+
+                    <div class="printer-top">
+
+                        <span>
+                            LASERADVENTURE
+                        </span>
+
+                        <div class="status-light"></div>
+
+                    </div>
+
+
+                    <div class="printer-inside">
+
+
+                        <!-- HOJA -->
+
+                        <div
+                            id="paper"
+                            class="paper">
+
+                            <div class="paper-lines">
+
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- ETAPA 1 -->
+
+                        <div
+                            id="stage1"
+                            class="machine-stage stage1">
+
+                            <strong>⚡</strong>
+
+                            <b>CARGA</b>
+
+                            <small>
+                                TAMBOR
+                            </small>
+
+                        </div>
+
+
+                        <!-- ETAPA 2 -->
+
+                        <div
+                            id="stage2"
+                            class="machine-stage stage2">
+
+                            <strong>🔴</strong>
+
+                            <b>LÁSER</b>
+
+                            <small>
+                                EXPOSICIÓN
+                            </small>
+
+                        </div>
+
+
+                        <!-- ETAPA 3 -->
+
+                        <div
+                            id="stage3"
+                            class="machine-stage stage3">
+
+                            <strong>⚫</strong>
+
+                            <b>TÓNER</b>
+
+                            <small>
+                                REVELADO
+                            </small>
+
+                        </div>
+
+
+                        <!-- ETAPA 4 -->
+
+                        <div
+                            id="stage4"
+                            class="machine-stage stage4">
+
+                            <strong>🔄</strong>
+
+                            <b>TRANSFERENCIA</b>
+
+                            <small>
+                                Al PAPEL
+                            </small>
+
+                        </div>
+
+
+                        <!-- ETAPA 5 -->
+
+                        <div
+                            id="stage5"
+                            class="machine-stage stage5">
+
+                            <strong>🔥</strong>
+
+                            <b>FUSIÓN</b>
+
+                            <small>
+                                CALOR + PRESIÓN
+                            </small>
+
+                        </div>
+
+
+                        <div class="roller roller1"></div>
+                        <div class="roller roller2"></div>
+                        <div class="roller roller3"></div>
+
+                    </div>
+
+
+                    <!-- SALIDA -->
+
+                    <div class="printer-output">
+
+                        <div
+                            id="finishedPaper"
+                            class="finished-paper">
+
+                            <strong>
+                                LÁSER
+                            </strong>
+
+                            <span></span>
+                            <span></span>
+                            <span></span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- INFORMACIÓN -->
+
+                <div class="process-info">
+
+                    <div class="step-counter">
+
+                        ETAPA
+                        <span id="stepNumber">
+                            0
+                        </span>
+                        / 5
+
+                    </div>
+
+                    <h3 id="processTitle">
+                        LISTO PARA IMPRIMIR
+                    </h3>
+
+                    <p id="processDescription">
+
+                        Pulsa "INICIAR IMPRESIÓN" para ver el proceso
+                        para comenzar.
+
+                    </p>
+
+                </div>
+
+
+                <button
+                    id="startPrint"
+                    class="main-button">
+
+                    ▶ INICIAR IMPRESIÓN
+
+                </button>
+
+
+                <!-- NAVEGACIÓN -->
+
+                <div class="section-navigation">
+
+                    <button data-section="inicio">
+                        ← INICIO
+                    </button>
+
+                    <button data-section="historia">
+                        HISTORIA →
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================
+             HISTORIA
+        ================================== -->
+
+        <section id="historia" class="page-section">
+
+            <div class="section-content">
+
+                <div class="section-title">
+
+                    <p>02 — HISTORIA</p>
+
+                    <h2>
+                        EVOLUCIÓN DE LA
+                        <span>IMPRESORA LÁSER</span>
+                    </h2>
+
+                </div>
+
+
+                <div class="timeline">
+
+
+                    <div class="timeline-card">
+
+                        <div class="timeline-year">
+                            1938
+                        </div>
+
+                        <h3>
+                            Primer proceso
+                            electrofotográfico
+                        </h3>
+
+                        <p>
+                            Se desarrolla una tecnología
+                            que posteriormente sería
+                            fundamental para la impresión láser.
+                        </p>
+
+                    </div>
+
+
+                    <div class="timeline-card">
+
+                        <div class="timeline-year">
+                            1960s
+                        </div>
+
+                        <h3>
+                            Desarrollo del láser
+                        </h3>
+
+                        <p>
+                            Comienzan los primeros
+                            desarrollos de sistemas
+                            de impresión láser.
+                        </p>
+
+                    </div>
+
+
+                    <div class="timeline-card">
+
+                        <div class="timeline-year">
+                            1970s
+                        </div>
+
+                        <h3>
+                            Primeras impresoras
+                            comerciales
+                        </h3>
+
+                        <p>
+                            La tecnología empieza a
+                            utilizarse comercialmente.
+                        </p>
+
+                    </div>
+
+
+                    <div class="timeline-card">
+
+                        <div class="timeline-year">
+                            1984
+                        </div>
+
+                        <h3>
+                            Popularización
+                        </h3>
+
+                        <p>
+                            Las impresoras láser comienzan
+                            a expandirse en oficinas.
+                        </p>
+
+                    </div>
+
+
+                    <div class="timeline-card">
+
+                        <div class="timeline-year">
+                            ACTUALIDAD
+                        </div>
+
+                        <h3>
+                            Impresión inteligente
+                        </h3>
+
+                        <p>
+                            Existen impresoras rápidas,
+                            inalámbricas y multifunción.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="section-navigation">
+
+                    <button data-section="proceso">
+                        ← PROCESO
+                    </button>
+
+                    <button data-section="componentes">
+                        COMPONENTES →
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================
+             COMPONENTES
+        ================================== -->
+
+        <section id="componentes" class="page-section">
+
+            <div class="section-content">
+
+                <div class="section-title">
+
+                    <p>03 — TECNOLOGÍA</p>
+
+                    <h2>
+                        COMPONENTES
+                        <span>PRINCIPALES</span>
+                    </h2>
+
+                </div>
+
+
+                <div class="components">
+
+
+                    <div class="component-card">
+
+                        <div>
+                            ⚡
+                        </div>
+
+                        <h3>
+                            LASER
+                        </h3>
+
+                        <p>
+                            Crea la imagen electrostática
+                            sobre el tambor.
+                        </p>
+
+                    </div>
+
+
+                    <div class="component-card">
+
+                        <div>
+                            🔵
+                        </div>
+
+                        <h3>
+                            TAMBOR
+                        </h3>
+
+                        <p>
+                            Recibe la imagen y permite
+                            que el tóner se adhiera.
+                        </p>
+
+                    </div>
+
+
+                    <div class="component-card">
+
+                        <div>
+                            ⚫
+                        </div>
+
+                        <h3>
+                            TONER
+                        </h3>
+
+                        <p>
+                            Polvo utilizado para formar
+                            la imagen sobre el papel.
+                        </p>
+
+                    </div>
+
+
+                    <div class="component-card">
+
+                        <div>
+                            🔥
+                        </div>
+
+                        <h3>
+                            FUSOR
+                        </h3>
+
+                        <p>
+                            Utiliza calor y presión para
+                            fijar el tóner al papel.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="section-navigation">
+
+                    <button data-section="historia">
+                        ← HISTORIA
+                    </button>
+
+                    <button data-section="quiz">
+                        QUIZ →
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================
+             QUIZ
+        ================================== -->
+
+        <section id="quiz" class="page-section">
+
+            <div class="section-content">
+
+                <div class="section-title">
+
+                    <p>04 — DESAFÍO</p>
+
+                    <h2>
+                        ¿Cuánto sabes sobre
+                        <span>impresoras láser?</span>
+                    </h2>
+
+                </div>
+
+
+                <div class="quiz-container">
+
+
+                    <div
+                        id="quizGame"
+                        class="quiz-game">
+
+                        <div class="quiz-progress">
+
+                            PREGUNTA
+
+                            <strong
+                                id="questionNumber">
+                                1
+                            </strong>
+
+                            / 8
+
+                        </div>
+
+
+                        <h3 id="question">
+                        </h3>
+
+
+                        <div
+                            id="answers"
+                            class="answers">
+                        </div>
+
+
+                        <p
+                            id="quizMessage"
+                            class="quiz-message">
+                        </p>
+
+
+                        <button
+                            id="nextQuestion"
+                            class="main-button">
+
+                            Siguiente →
+
+                        </button>
+
+                    </div>
+
+
+                    <!-- RESULTADO -->
+
+                    <div
+                        id="gameOver"
+                        class="game-over">
+
+                        <div class="game-icon">
+                            🏆
+                        </div>
+
+                        <p>
+                            EXPERIENCIA COMPLETADA
+                        </p>
+
+                        <h2>
+                            JUEGO TERMINADO
+                        </h2>
+
+                        <div
+                            id="finalScore"
+                            class="final-score">
+                        </div>
+
+                        <p id="finalMessage">
+                        </p>
+
+                        <button
+                            id="restartQuiz"
+                            class="main-button">
+
+                            🔄 Jugar nuevamente
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <div class="section-navigation">
+
+                    <button data-section="componentes">
+                        ← Componentes
+                    </button>
+
+                    <button data-section="inicio">
+                        Volver al inicio ↑
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =================================
+         JAVASCRIPT
+    ================================== -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
